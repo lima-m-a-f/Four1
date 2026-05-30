@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "SaaS platform with 4 interconnected apps: learn, teach, hire and work — where certificates unlock income opportunities",
   "keywords": ["saas", "education", "freelance", "marketplace", "certificates", "react", "claude-ai"],
-  "homepage": "https://github.com/seu-usuario/four-suite#readme",
+  "homepage": "https://github.com/lima-m-a-f/Four1#readme",
   "license": "MIT",
   "private": false,
   "scripts": {
@@ -27,7 +27,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/seu-usuario/four-suite.git"
+    "url": "https://github.com/lima-m-a-f/Four1.git"
   },
   "engines": {
     "node": ">=18.0.0"

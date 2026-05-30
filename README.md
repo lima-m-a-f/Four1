@@ -124,7 +124,7 @@ npm start
 
 ### Setup completo
 ```bash
-git clone https://github.com/seu-usuario/four-suite
+git clone https://github.com/lima-m-a-f/Four1
 cd four-suite
 npm install
 cp .env.example .env.local
