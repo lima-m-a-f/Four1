@@ -198,7 +198,7 @@ git commit -m "feat(learn): adicionar progresso por módulo"
 
 ## 📄 Licença
 
-MIT © 2025 four✦suite
+MIT © 2026 four✦suite
 
 ---
 
