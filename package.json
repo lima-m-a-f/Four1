@@ -1,0 +1,35 @@
+{
+  "name": "four-suite",
+  "version": "0.1.0",
+  "description": "SaaS platform with 4 interconnected apps: learn, teach, hire and work — where certificates unlock income opportunities",
+  "keywords": ["saas", "education", "freelance", "marketplace", "certificates", "react", "claude-ai"],
+  "homepage": "https://github.com/seu-usuario/four-suite#readme",
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "demo": "react-scripts start"
+  },
+  "dependencies": {
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "next": "^14.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^14.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seu-usuario/four-suite.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
